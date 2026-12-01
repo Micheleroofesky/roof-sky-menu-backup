@@ -1432,5 +1432,432 @@
         }
       ]
     }
+  },
+  "promotions": [],
+  "visibility": {
+    "[\"Food\",\"\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Vini\",\"\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Birre\",\"\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Dolci\",\"\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Bibite\",\"\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Cocktail\",\"\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Bollicine\",\"\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Distillati\",\"\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Food\",\"FRUTTA\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible",
+      "endDate": "",
+      "endTime": "",
+      "startDate": "",
+      "startTime": ""
+    },
+    "[\"Vini\",\"CALICE\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Caffetteria\",\"\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Distillati\",\"GIN\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Distillati\",\"RUM\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Cocktail\",\"SPRITZ\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Vini\",\"VINI ROSSI\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Cocktail\",\"MARTINI\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Cocktail\",\"PESTATI\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Distillati\",\"AMARI\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Distillati\",\"VODKA\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Food\",\"DA MANGIARE\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Cocktail\",\"PROIBITI\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Distillati\",\"BRANDY\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Distillati\",\"COGNAC\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Distillati\",\"GRAPPE\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Distillati\",\"WHISKY\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Vini\",\"VINI BIANCHI\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Cocktail\",\"SIGNATURE\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Cocktail\",\"SPARKLING\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Bollicine\",\"CHAMPAGNE\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Cocktail\",\"ANALCOLICI\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Bollicine\",\"TRENTO DOC\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Bollicine\",\"FRANCIACORTA\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Cocktail\",\"CONTEMPORANEI\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Cocktail\",\"QUELLI CHE VERRANNO\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    },
+    "[\"Bollicine\",\"LE NOSTRE BOLLICINE\"]": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mode": "visible"
+    }
   }
 }
