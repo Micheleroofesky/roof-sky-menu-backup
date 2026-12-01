@@ -1433,50 +1433,7 @@
       ]
     }
   },
-  "promotions": [
-    {
-      "x": 50,
-      "y": 85,
-      "id": "91f8b040-aaf2-41a6-9d79-0a445894b9b0",
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "name": "TEST",
-      "image": "https://raw.githubusercontent.com/Micheleroofesky/roof-sky-menu-backup/main/promotion-images/65b6635a0dc92a627ca4026f26d1173b281b05a50faa15c0b186953e3cb3e7ff.jpg",
-      "pages": [
-        "Home"
-      ],
-      "button": "Scopri",
-      "closeX": 92,
-      "closeY": 8,
-      "target": "Cocktail",
-      "closeBg": "#063e51",
-      "enabled": true,
-      "buttonBg": "#063e51",
-      "duration": 0,
-      "priority": 0,
-      "closeFont": 28,
-      "closeSize": 44,
-      "frequency": "session",
-      "popupSize": 100,
-      "buttonFont": 15,
-      "closeColor": "#fff7eb",
-      "buttonColor": "#fff7eb",
-      "buttonWidth": 65,
-      "closeBorder": "#f7f1d9",
-      "popupRadius": 16,
-      "buttonBorder": "#f7f1d9",
-      "buttonHeight": 12,
-      "closeOpacity": 91,
-      "buttonOpacity": 91
-    }
-  ],
+  "promotions": [],
   "visibility": {
     "[\"Food\",\"\"]": {
       "days": [
