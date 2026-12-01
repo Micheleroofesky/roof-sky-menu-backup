@@ -87,6 +87,55 @@
       ]
     }
   },
+  "layout": {
+    "main": [
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Vini"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Distillati"
+      },
+      {
+        "h": 1,
+        "w": 2,
+        "name": "Cocktail"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Bollicine"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Birre"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Caffetteria"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Bibite"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Food"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Dolci"
+      }
+    ]
+  },
   "sezioni": {
     "Food": {
       "sottocategorie": {
