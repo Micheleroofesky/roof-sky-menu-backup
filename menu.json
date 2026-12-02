@@ -87,7 +87,102 @@
       ]
     }
   },
-  "layout": {},
+  "layout": {
+    "main": [
+      {
+        "h": 1,
+        "w": 3,
+        "name": "Cocktail"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Vini"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Bollicine"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Birre"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Distillati"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Bibite"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Food"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Dolci"
+      },
+      {
+        "h": 1,
+        "w": 1,
+        "name": "Caffetteria"
+      }
+    ],
+    "side": [
+      {
+        "h": 1,
+        "w": 3,
+        "name": "Cocktail"
+      },
+      {
+        "h": 1,
+        "w": 3,
+        "name": "Bollicine"
+      },
+      {
+        "h": 1,
+        "w": 3,
+        "name": "Caffetteria"
+      },
+      {
+        "h": 1,
+        "w": 3,
+        "name": "Distillati"
+      },
+      {
+        "h": 1,
+        "w": 3,
+        "name": "Bibite"
+      },
+      {
+        "h": 1,
+        "w": 3,
+        "name": "Food"
+      },
+      {
+        "h": 1,
+        "w": 3,
+        "name": "Dolci"
+      },
+      {
+        "h": 1,
+        "w": 3,
+        "name": "Birre"
+      },
+      {
+        "h": 1,
+        "w": 3,
+        "name": "Vini"
+      }
+    ]
+  },
   "sezioni": {
     "Food": {
       "sottocategorie": {
@@ -1434,7 +1529,50 @@
       ]
     }
   },
-  "promotions": [],
+  "promotions": [
+    {
+      "x": 51,
+      "y": 62,
+      "id": "d983baff-4550-47b3-a6ed-97b1c6e45ad7",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "name": "Drink della settimana",
+      "image": "https://raw.githubusercontent.com/Micheleroofesky/roof-sky-menu-backup/main/promotion-images/fda3b77dac22a118229e539cbe631eb923062cc53f9862407f1e5ff9a96f6a63.jpg",
+      "pages": [
+        "Home"
+      ],
+      "button": "SCOPRI I NOSTI COCKTAIL!",
+      "closeX": 92,
+      "closeY": 5,
+      "target": "Cocktail",
+      "closeBg": "#ff9300",
+      "enabled": true,
+      "buttonBg": "#ffffff",
+      "duration": 0,
+      "priority": 0,
+      "closeFont": 18,
+      "closeSize": 28,
+      "frequency": "page",
+      "popupSize": 94,
+      "buttonFont": 14,
+      "closeColor": "#fff7eb",
+      "buttonColor": "#ffffff",
+      "buttonWidth": 69,
+      "closeBorder": "#ff9300",
+      "popupRadius": 34,
+      "buttonBorder": "#ff9300",
+      "buttonHeight": 9,
+      "closeOpacity": 27,
+      "buttonOpacity": 17
+    }
+  ],
   "visibility": {
     "[\"Food\",\"\"]": {
       "days": [
